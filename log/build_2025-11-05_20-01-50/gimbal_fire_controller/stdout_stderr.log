@@ -1,0 +1,66 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/kalman/kalman3d.cpp.o[0m
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:[m[K In constructor ‘[01m[KKalman3D::Kalman3D(double)[m[K’:
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:13:5:[m[K [01;31m[Kerror: [m[K‘[01m[KrebuildFandQ[m[K’ was not declared in this scope
+   13 |     [01;31m[KrebuildFandQ[m[K();
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:[m[K At global scope:
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:16:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid Kalman3D::rebuildFandQ()[m[K’
+   16 | void [01;31m[KKalman3D[m[K::rebuildFandQ() {
+      |      [01;31m[K^~~~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:16:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid Kalman3D::rebuildFandQ()[m[K’
+In file included from [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:1[m[K:
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.hpp:4:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass Kalman3D[m[K’ defined here
+    4 | class [01;36m[KKalman3D[m[K {
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:39:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid Kalman3D::setDt(double)[m[K’
+   39 | void [01;31m[KKalman3D[m[K::setDt(double dt) {
+      |      [01;31m[K^~~~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:39:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid Kalman3D::setDt(double)[m[K’
+In file included from [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:1[m[K:
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.hpp:4:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass Kalman3D[m[K’ defined here
+    4 | class [01;36m[KKalman3D[m[K {
+      |       [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:7[m[K,
+                 from [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:10[m[K:
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:[m[K In constructor ‘[01m[Kauto_aim::Lightbar::Lightbar(const cv::RotatedRect&, std::size_t)[m[K’:
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:57:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   57 |   Lightbar(const cv::RotatedRect & rotated_rect, [01;35m[Kstd::size_t id[m[K)
+      |                                                  [01;35m[K~~~~~~~~~~~~^~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:[m[K At global scope:
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:36:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- ARMOR_WIDTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+   36 |     {[01;35m[K-ARMOR_WIDTH / 2.0f[m[K, -LIGHTBAR_LENGTH / 2.0f, 0.0f},
+      |      [01;35m[K~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:36:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:36:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- LIGHTBAR_LENGTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+   36 |     {-ARMOR_WIDTH / 2.0f, [01;35m[K-LIGHTBAR_LENGTH / 2.0f[m[K, 0.0f},
+      |                           [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:36:44:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:37:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)ARMOR_WIDTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+   37 |     { [01;35m[KARMOR_WIDTH / 2.0f[m[K, -LIGHTBAR_LENGTH / 2.0f, 0.0f},
+      |       [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:37:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:37:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- LIGHTBAR_LENGTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+   37 |     { ARMOR_WIDTH / 2.0f, [01;35m[K-LIGHTBAR_LENGTH / 2.0f[m[K, 0.0f},
+      |                           [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:37:44:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:38:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)ARMOR_WIDTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+   38 |     { [01;35m[KARMOR_WIDTH / 2.0f[m[K,  LIGHTBAR_LENGTH / 2.0f, 0.0f},
+      |       [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:38:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:38:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)LIGHTBAR_LENGTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+   38 |     { ARMOR_WIDTH / 2.0f,  [01;35m[KLIGHTBAR_LENGTH / 2.0f[m[K, 0.0f},
+      |                            [01;35m[K~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:38:44:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:39:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- ARMOR_WIDTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+   39 |     {[01;35m[K-ARMOR_WIDTH / 2.0f[m[K,  LIGHTBAR_LENGTH / 2.0f, 0.0f}};
+      |      [01;35m[K~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:39:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:39:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)LIGHTBAR_LENGTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+   39 |     {-ARMOR_WIDTH / 2.0f,  [01;35m[KLIGHTBAR_LENGTH / 2.0f[m[K, 0.0f}};
+      |                            [01;35m[K~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:39:44:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:104：CMakeFiles/auto_aim_node.dir/kalman/kalman3d.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/auto_aim_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

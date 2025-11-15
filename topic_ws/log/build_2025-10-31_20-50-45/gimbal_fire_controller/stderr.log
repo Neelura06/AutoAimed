@@ -1,0 +1,6 @@
+In file included from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:7[m[K,
+                 from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:10[m[K:
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:[m[K In constructor ‘[01m[Kauto_aim::Lightbar::Lightbar(const cv::RotatedRect&, std::size_t)[m[K’:
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:57:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   57 |   Lightbar(const cv::RotatedRect & rotated_rect, [01;35m[Kstd::size_t id[m[K)
+      |                                                  [01;35m[K~~~~~~~~~~~~^~[m[K

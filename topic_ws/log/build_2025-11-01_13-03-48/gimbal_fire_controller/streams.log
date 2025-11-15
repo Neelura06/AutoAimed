@@ -1,0 +1,108 @@
+[0.008s] Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+[0.034s] [ 25%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o[0m
+[0.838s] In file included from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:7[m[K,
+[0.838s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:1[m[K:
+[0.838s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:[m[K In constructor ‘[01m[Kauto_aim::Lightbar::Lightbar(const cv::RotatedRect&, std::size_t)[m[K’:
+[0.838s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:57:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[0.838s]    57 |   Lightbar(const cv::RotatedRect & rotated_rect, [01;35m[Kstd::size_t id[m[K)
+[0.838s]       |                                                  [01;35m[K~~~~~~~~~~~~^~[m[K
+[1.254s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:[m[K At global scope:
+[1.254s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:22:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- ARMOR_WIDTH) / (double)2)[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[1.254s]    22 |     {[01;35m[K-ARMOR_WIDTH / 2[m[K, -LIGHTBAR_LENGTH / 2, 0},
+[1.254s]       |      [01;35m[K~~~~~~~~~~~~~^~~[m[K
+[1.254s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:22:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[1.254s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:22:41:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- LIGHTBAR_LENGTH) / (double)2)[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[1.254s]    22 |     {-ARMOR_WIDTH / 2, [01;35m[K-LIGHTBAR_LENGTH / 2[m[K, 0},
+[1.254s]       |                        [01;35m[K~~~~~~~~~~~~~~~~~^~~[m[K
+[1.254s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:22:41:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[1.254s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:23:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)ARMOR_WIDTH) / (double)2)[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[1.254s]    23 |     { [01;35m[KARMOR_WIDTH / 2[m[K, -LIGHTBAR_LENGTH / 2, 0},
+[1.254s]       |       [01;35m[K~~~~~~~~~~~~^~~[m[K
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:23:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:23:41:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- LIGHTBAR_LENGTH) / (double)2)[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[1.255s]    23 |     { ARMOR_WIDTH / 2, [01;35m[K-LIGHTBAR_LENGTH / 2[m[K, 0},
+[1.255s]       |                        [01;35m[K~~~~~~~~~~~~~~~~~^~~[m[K
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:23:41:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:24:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)ARMOR_WIDTH) / (double)2)[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[1.255s]    24 |     { [01;35m[KARMOR_WIDTH / 2[m[K,  LIGHTBAR_LENGTH / 2, 0},
+[1.255s]       |       [01;35m[K~~~~~~~~~~~~^~~[m[K
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:24:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:24:41:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)LIGHTBAR_LENGTH) / (double)2)[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[1.255s]    24 |     { ARMOR_WIDTH / 2,  [01;35m[KLIGHTBAR_LENGTH / 2[m[K, 0},
+[1.255s]       |                         [01;35m[K~~~~~~~~~~~~~~~~^~~[m[K
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:24:41:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:25:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- ARMOR_WIDTH) / (double)2)[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[1.255s]    25 |     {[01;35m[K-ARMOR_WIDTH / 2[m[K,  LIGHTBAR_LENGTH / 2, 0}};
+[1.255s]       |      [01;35m[K~~~~~~~~~~~~~^~~[m[K
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:25:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:25:41:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)LIGHTBAR_LENGTH) / (double)2)[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[1.255s]    25 |     {-ARMOR_WIDTH / 2,  [01;35m[KLIGHTBAR_LENGTH / 2[m[K, 0}};
+[1.255s]       |                         [01;35m[K~~~~~~~~~~~~~~~~^~~[m[K
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:25:41:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:[m[K In function ‘[01m[Kauto_aim::Armor makeFakeArmor(float)[m[K’:
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:35:21:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kauto_aim::Armor::Armor()[m[K’
+[1.255s]    35 |     auto_aim::Armor [01;31m[Ka[m[K;
+[1.255s]       |                     [01;31m[K^[m[K
+[1.255s] In file included from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:7[m[K,
+[1.255s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:1[m[K:
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:102:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kauto_aim::Armor::Armor(const auto_aim::Lightbar&, const auto_aim::Lightbar&)[m[K’
+[1.255s]   102 |   [01;36m[KArmor[m[K(const Lightbar & left, const Lightbar & right) : left(left), right(right)
+[1.255s]       |   [01;36m[K^~~~~[m[K
+[1.255s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:102:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+[1.256s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:81:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kauto_aim::Armor::Armor(const auto_aim::Armor&)[m[K’
+[1.256s]    81 | struct [01;36m[KArmor[m[K
+[1.256s]       |        [01;36m[K^~~~~[m[K
+[1.256s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:81:8:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[1.256s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:81:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kauto_aim::Armor::Armor(auto_aim::Armor&&)[m[K’
+[1.256s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:81:8:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[1.256s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:36:48:[m[K [01;31m[Kerror: [m[Kpassing ‘[01m[Kconst Point2f[m[K’ {aka ‘[01m[Kconst cv::Point_<float>[m[K’} as ‘[01m[Kthis[m[K’ argument discards qualifiers [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[1.256s]    36 |     a.left.top     = cv::Point2f(cx - w, cy - h[01;31m[K)[m[K;
+[1.256s]       |                                                [01;31m[K^[m[K
+[1.256s] In file included from [01m[K/usr/include/opencv4/opencv2/core.hpp:57[m[K,
+[1.256s]                  from [01m[K/usr/include/opencv4/opencv2/opencv.hpp:52[m[K,
+[1.256s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:5[m[K,
+[1.256s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:1[m[K:
+[1.256s] [01m[K/usr/include/opencv4/opencv2/core/types.hpp:1207:14:[m[K [01;36m[Knote: [m[K  in call to ‘[01m[Kcv::Point_<_Tp>& cv::Point_<_Tp>::operator=(cv::Point_<_Tp>&&) [with _Tp = float][m[K’
+[1.256s]  1207 | Point_<_Tp>& [01;36m[KPoint_<_Tp>[m[K::operator = (Point_&& pt) CV_NOEXCEPT
+[1.256s]       |              [01;36m[K^~~~~~~~~~~[m[K
+[1.256s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:37:48:[m[K [01;31m[Kerror: [m[Kpassing ‘[01m[Kconst Point2f[m[K’ {aka ‘[01m[Kconst cv::Point_<float>[m[K’} as ‘[01m[Kthis[m[K’ argument discards qualifiers [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[1.256s]    37 |     a.left.bottom  = cv::Point2f(cx - w, cy + h[01;31m[K)[m[K;
+[1.256s]       |                                                [01;31m[K^[m[K
+[1.256s] In file included from [01m[K/usr/include/opencv4/opencv2/core.hpp:57[m[K,
+[1.256s]                  from [01m[K/usr/include/opencv4/opencv2/opencv.hpp:52[m[K,
+[1.256s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:5[m[K,
+[1.256s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:1[m[K:
+[1.256s] [01m[K/usr/include/opencv4/opencv2/core/types.hpp:1207:14:[m[K [01;36m[Knote: [m[K  in call to ‘[01m[Kcv::Point_<_Tp>& cv::Point_<_Tp>::operator=(cv::Point_<_Tp>&&) [with _Tp = float][m[K’
+[1.256s]  1207 | Point_<_Tp>& [01;36m[KPoint_<_Tp>[m[K::operator = (Point_&& pt) CV_NOEXCEPT
+[1.256s]       |              [01;36m[K^~~~~~~~~~~[m[K
+[1.256s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:38:48:[m[K [01;31m[Kerror: [m[Kpassing ‘[01m[Kconst Point2f[m[K’ {aka ‘[01m[Kconst cv::Point_<float>[m[K’} as ‘[01m[Kthis[m[K’ argument discards qualifiers [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[1.256s]    38 |     a.right.top    = cv::Point2f(cx + w, cy - h[01;31m[K)[m[K;
+[1.256s]       |                                                [01;31m[K^[m[K
+[1.256s] In file included from [01m[K/usr/include/opencv4/opencv2/core.hpp:57[m[K,
+[1.256s]                  from [01m[K/usr/include/opencv4/opencv2/opencv.hpp:52[m[K,
+[1.256s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:5[m[K,
+[1.256s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:1[m[K:
+[1.256s] [01m[K/usr/include/opencv4/opencv2/core/types.hpp:1207:14:[m[K [01;36m[Knote: [m[K  in call to ‘[01m[Kcv::Point_<_Tp>& cv::Point_<_Tp>::operator=(cv::Point_<_Tp>&&) [with _Tp = float][m[K’
+[1.256s]  1207 | Point_<_Tp>& [01;36m[KPoint_<_Tp>[m[K::operator = (Point_&& pt) CV_NOEXCEPT
+[1.257s]       |              [01;36m[K^~~~~~~~~~~[m[K
+[1.257s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:39:48:[m[K [01;31m[Kerror: [m[Kpassing ‘[01m[Kconst Point2f[m[K’ {aka ‘[01m[Kconst cv::Point_<float>[m[K’} as ‘[01m[Kthis[m[K’ argument discards qualifiers [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[1.257s]    39 |     a.right.bottom = cv::Point2f(cx + w, cy + h[01;31m[K)[m[K;
+[1.257s]       |                                                [01;31m[K^[m[K
+[1.257s] In file included from [01m[K/usr/include/opencv4/opencv2/core.hpp:57[m[K,
+[1.257s]                  from [01m[K/usr/include/opencv4/opencv2/opencv.hpp:52[m[K,
+[1.257s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:5[m[K,
+[1.257s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:1[m[K:
+[1.257s] [01m[K/usr/include/opencv4/opencv2/core/types.hpp:1207:14:[m[K [01;36m[Knote: [m[K  in call to ‘[01m[Kcv::Point_<_Tp>& cv::Point_<_Tp>::operator=(cv::Point_<_Tp>&&) [with _Tp = float][m[K’
+[1.257s]  1207 | Point_<_Tp>& [01;36m[KPoint_<_Tp>[m[K::operator = (Point_&& pt) CV_NOEXCEPT
+[1.257s]       |              [01;36m[K^~~~~~~~~~~[m[K
+[1.273s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.273s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:43:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.273s]    43 | int main([01;35m[Kint argc[m[K, char *argv[])
+[1.274s]       |          [01;35m[K~~~~^~~~[m[K
+[1.274s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:43:26:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.274s]    43 | int main(int argc, [01;35m[Kchar *argv[][m[K)
+[1.274s]       |                    [01;35m[K~~~~~~^~~~~~[m[K
+[1.566s] gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:76：CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o] 错误 1
+[1.566s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/auto_aim_node.dir/all] 错误 2
+[1.566s] gmake: *** [Makefile:146：all] 错误 2
+[1.568s] Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32

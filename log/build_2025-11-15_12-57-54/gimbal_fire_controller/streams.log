@@ -1,0 +1,66 @@
+[0.009s] Invoking command in '/home/spy/chapt_3/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt_3/build/gimbal_fire_controller -- -j32 -l32
+[0.044s] [ 25%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o[0m
+[2.566s] In file included from [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:7[m[K,
+[2.566s]                  from [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:9[m[K:
+[2.566s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:[m[K In constructor ‘[01m[Kauto_aim::Lightbar::Lightbar(const cv::RotatedRect&, std::size_t)[m[K’:
+[2.566s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:57:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.566s]    57 |   Lightbar(const cv::RotatedRect & rotated_rect, [01;35m[Kstd::size_t id[m[K)
+[2.566s]       |                                                  [01;35m[K~~~~~~~~~~~~^~[m[K
+[3.179s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:[m[K At global scope:
+[3.179s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:59:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- ARMOR_WIDTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[3.179s]    59 |     {[01;35m[K-ARMOR_WIDTH / 2.0f[m[K, -LIGHTBAR_LENGTH / 2.0f, 0.0f},
+[3.179s]       |      [01;35m[K~~~~~~~~~~~~~^~~~~~[m[K
+[3.179s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:59:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:59:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- LIGHTBAR_LENGTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[3.180s]    59 |     {-ARMOR_WIDTH / 2.0f, [01;35m[K-LIGHTBAR_LENGTH / 2.0f[m[K, 0.0f},
+[3.180s]       |                           [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:59:44:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:60:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)ARMOR_WIDTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[3.180s]    60 |     { [01;35m[KARMOR_WIDTH / 2.0f[m[K, -LIGHTBAR_LENGTH / 2.0f, 0.0f},
+[3.180s]       |       [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:60:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:60:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- LIGHTBAR_LENGTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[3.180s]    60 |     { ARMOR_WIDTH / 2.0f, [01;35m[K-LIGHTBAR_LENGTH / 2.0f[m[K, 0.0f},
+[3.180s]       |                           [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:60:44:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:61:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)ARMOR_WIDTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[3.180s]    61 |     { [01;35m[KARMOR_WIDTH / 2.0f[m[K,  LIGHTBAR_LENGTH / 2.0f, 0.0f},
+[3.180s]       |       [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:61:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:61:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)LIGHTBAR_LENGTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[3.180s]    61 |     { ARMOR_WIDTH / 2.0f,  [01;35m[KLIGHTBAR_LENGTH / 2.0f[m[K, 0.0f},
+[3.180s]       |                            [01;35m[K~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:61:44:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:62:19:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K((- ARMOR_WIDTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[3.180s]    62 |     {[01;35m[K-ARMOR_WIDTH / 2.0f[m[K,  LIGHTBAR_LENGTH / 2.0f, 0.0f}};
+[3.180s]       |      [01;35m[K~~~~~~~~~~~~~^~~~~~[m[K
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:62:19:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:62:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(((double)LIGHTBAR_LENGTH) / ((double)2.0e+0f))[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[3.180s]    62 |     {-ARMOR_WIDTH / 2.0f,  [01;35m[KLIGHTBAR_LENGTH / 2.0f[m[K, 0.0f}};
+[3.180s]       |                            [01;35m[K~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.180s] [01m[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:62:44:[m[K [01;36m[Knote: [m[K the expression has a constant value but is not a C++ constant-expression
+[7.752s] [ 50%] [32m[1mLinking CXX executable auto_aim_node[0m
+[8.426s] [100%] Built target auto_aim_node
+[8.429s] Invoked command in '/home/spy/chapt_3/build/gimbal_fire_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt_3/build/gimbal_fire_controller -- -j32 -l32
+[8.432s] Invoking command in '/home/spy/chapt_3/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/spy/chapt_3/build/gimbal_fire_controller
+[8.432s] -- Install configuration: ""
+[8.433s] -- Installing: /home/spy/chapt_3/install/gimbal_fire_controller/lib/gimbal_fire_controller/auto_aim_node
+[8.439s] -- Set runtime path of "/home/spy/chapt_3/install/gimbal_fire_controller/lib/gimbal_fire_controller/auto_aim_node" to ""
+[8.439s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/models
+[8.439s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/models/tiny_resnet.onnx
+[8.439s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/package_run_dependencies/gimbal_fire_controller
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/parent_prefix_path/gimbal_fire_controller
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/ament_prefix_path.sh
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/ament_prefix_path.dsv
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/path.sh
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/path.dsv
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.bash
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.sh
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.zsh
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.dsv
+[8.440s] -- Installing: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/package.dsv
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/packages/gimbal_fire_controller
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/cmake/gimbal_fire_controllerConfig.cmake
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/cmake/gimbal_fire_controllerConfig-version.cmake
+[8.440s] -- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/package.xml
+[8.441s] Invoked command in '/home/spy/chapt_3/build/gimbal_fire_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/spy/chapt_3/build/gimbal_fire_controller

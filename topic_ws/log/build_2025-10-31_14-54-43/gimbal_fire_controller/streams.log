@@ -1,0 +1,26 @@
+[0.008s] Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+[0.022s] [ 25%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o[0m
+[0.022s] [ 50%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/detector.cpp.o[0m
+[0.023s] [ 75%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/kalman3d.cpp.o[0m
+[0.028s] In file included from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/kalman3d.cpp:1[m[K:
+[0.028s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/include/gimbal_fire_controller/kalman3d.hpp:2:10:[m[K [01;31m[Kfatal error: [m[KEigen/Dense: 没有那个文件或目录
+[0.028s]     2 | #include [01;31m[K<Eigen/Dense>[m[K
+[0.028s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[0.028s] compilation terminated.
+[0.029s] gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:104：CMakeFiles/auto_aim_node.dir/src/kalman3d.cpp.o] 错误 1
+[0.029s] gmake[2]: *** 正在等待未完成的任务....
+[0.221s] In file included from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:8[m[K:
+[0.221s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/include/gimbal_fire_controller/kalman3d.hpp:2:10:[m[K [01;31m[Kfatal error: [m[KEigen/Dense: 没有那个文件或目录
+[0.221s]     2 | #include [01;31m[K<Eigen/Dense>[m[K
+[0.221s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[0.221s] compilation terminated.
+[0.225s] gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:76：CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o] 错误 1
+[0.703s] In file included from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/include/gimbal_fire_controller/detector.hpp:7[m[K,
+[0.703s]                  from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/detector.cpp:1[m[K:
+[0.703s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/include/gimbal_fire_controller/armor.hpp:[m[K In constructor ‘[01m[Kauto_aim::Lightbar::Lightbar(const cv::RotatedRect&, std::size_t)[m[K’:
+[0.703s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/include/gimbal_fire_controller/armor.hpp:57:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[0.703s]    57 |   Lightbar(const cv::RotatedRect & rotated_rect, [01;35m[Kstd::size_t id[m[K)
+[0.703s]       |                                                  [01;35m[K~~~~~~~~~~~~^~[m[K
+[1.138s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/auto_aim_node.dir/all] 错误 2
+[1.138s] gmake: *** [Makefile:146：all] 错误 2
+[1.140s] Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32

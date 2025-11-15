@@ -1,0 +1,9 @@
+[0.007s] Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+[0.022s] [ 50%] [32m[1mLinking CXX executable gimbal_fire_node[0m
+[0.141s] /usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+[0.142s] (.text+0x1b): undefined reference to `main'
+[0.143s] collect2: error: ld returned 1 exit status
+[0.144s] gmake[2]: *** [CMakeFiles/gimbal_fire_node.dir/build.make:230：gimbal_fire_node] 错误 1
+[0.144s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/gimbal_fire_node.dir/all] 错误 2
+[0.144s] gmake: *** [Makefile:146：all] 错误 2
+[0.146s] Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32

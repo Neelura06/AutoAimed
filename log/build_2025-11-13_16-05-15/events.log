@@ -1,0 +1,151 @@
+[0.000000] (-) TimerEvent: {}
+[0.000520] (gimbal_fire_controller) JobQueued: {'identifier': 'gimbal_fire_controller', 'dependencies': OrderedDict()}
+[0.000608] (gimbal_fire_controller) JobStarted: {'identifier': 'gimbal_fire_controller'}
+[0.006268] (gimbal_fire_controller) JobProgress: {'identifier': 'gimbal_fire_controller', 'progress': 'cmake'}
+[0.007160] (gimbal_fire_controller) JobProgress: {'identifier': 'gimbal_fire_controller', 'progress': 'build'}
+[0.007183] (gimbal_fire_controller) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/spy/chapt_3/build/gimbal_fire_controller', '--', '-j32', '-l32'], 'cwd': '/home/spy/chapt_3/build/gimbal_fire_controller', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'spy'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/spy/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/211/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/spy'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.105.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/211/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/spy/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/211/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/211/usr/share/code/code'), ('MANAGERPID', '1401'), ('SYSTEMD_EXEC_PID', '1706'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2500'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'spy'), ('JOURNAL_STREAM', '8:16150'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'spy'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/spy/.local/bin:/opt/ros/humble/bin:/home/spy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/spy-Legion-R9000P-ADR10:@/tmp/.ICE-unix/1683,unix/spy-Legion-R9000P-ADR10:/tmp/.ICE-unix/1683'), ('GTK_EXE_PREFIX', '/snap/code/211/usr'), ('INVOCATION_ID', 'df92409461ac4e6e974d93dffc839cc7'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/211/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/spy/snap/code/211/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-87e153bc1f.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/spy/snap/code/211/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/spy/chapt_3/build/gimbal_fire_controller'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/home/spy/snap/code/211/.local/share:/home/spy/snap/code/211:/snap/code/211/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.040022] (gimbal_fire_controller) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o\x1b[0m\n'}
+[0.099818] (-) TimerEvent: {}
+[0.199995] (-) TimerEvent: {}
+[0.300133] (-) TimerEvent: {}
+[0.400277] (-) TimerEvent: {}
+[0.500438] (-) TimerEvent: {}
+[0.600585] (-) TimerEvent: {}
+[0.700743] (-) TimerEvent: {}
+[0.800908] (-) TimerEvent: {}
+[0.901115] (-) TimerEvent: {}
+[1.001269] (-) TimerEvent: {}
+[1.101430] (-) TimerEvent: {}
+[1.201573] (-) TimerEvent: {}
+[1.301725] (-) TimerEvent: {}
+[1.401833] (-) TimerEvent: {}
+[1.501983] (-) TimerEvent: {}
+[1.602186] (-) TimerEvent: {}
+[1.702438] (-) TimerEvent: {}
+[1.802596] (-) TimerEvent: {}
+[1.902761] (-) TimerEvent: {}
+[2.002945] (-) TimerEvent: {}
+[2.093550] (gimbal_fire_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/detector.hpp:7\x1b[m\x1b[K,\n'}
+[2.093694] (gimbal_fire_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:9\x1b[m\x1b[K:\n'}
+[2.093758] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[Kauto_aim::Lightbar::Lightbar(const cv::RotatedRect&, std::size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.093823] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/tasks/armor.hpp:57:62:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kid\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.093891] (gimbal_fire_controller) StderrLine: {'line': b'   57 |   Lightbar(const cv::RotatedRect & rotated_rect, \x1b[01;35m\x1b[Kstd::size_t id\x1b[m\x1b[K)\n'}
+[2.093946] (gimbal_fire_controller) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[2.103030] (-) TimerEvent: {}
+[2.203183] (-) TimerEvent: {}
+[2.303323] (-) TimerEvent: {}
+[2.403454] (-) TimerEvent: {}
+[2.503584] (-) TimerEvent: {}
+[2.603722] (-) TimerEvent: {}
+[2.633080] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:\x1b[m\x1b[K At global scope:\n'}
+[2.633187] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:59:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Knarrowing conversion of \xe2\x80\x98\x1b[01m\x1b[K((- ARMOR_WIDTH) / ((double)2.0e+0f))\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing\x07-Wnarrowing\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.633251] (gimbal_fire_controller) StderrLine: {'line': b'   59 |     {\x1b[01;35m\x1b[K-ARMOR_WIDTH / 2.0f\x1b[m\x1b[K, -LIGHTBAR_LENGTH / 2.0f, 0.0f},\n'}
+[2.633307] (gimbal_fire_controller) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.633364] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:59:19:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K the expression has a constant value but is not a C++ constant-expression\n'}
+[2.633428] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:59:44:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Knarrowing conversion of \xe2\x80\x98\x1b[01m\x1b[K((- LIGHTBAR_LENGTH) / ((double)2.0e+0f))\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing\x07-Wnarrowing\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.633490] (gimbal_fire_controller) StderrLine: {'line': b'   59 |     {-ARMOR_WIDTH / 2.0f, \x1b[01;35m\x1b[K-LIGHTBAR_LENGTH / 2.0f\x1b[m\x1b[K, 0.0f},\n'}
+[2.633541] (gimbal_fire_controller) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.633593] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:59:44:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K the expression has a constant value but is not a C++ constant-expression\n'}
+[2.633645] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:60:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Knarrowing conversion of \xe2\x80\x98\x1b[01m\x1b[K(((double)ARMOR_WIDTH) / ((double)2.0e+0f))\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing\x07-Wnarrowing\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.633698] (gimbal_fire_controller) StderrLine: {'line': b'   60 |     { \x1b[01;35m\x1b[KARMOR_WIDTH / 2.0f\x1b[m\x1b[K, -LIGHTBAR_LENGTH / 2.0f, 0.0f},\n'}
+[2.633749] (gimbal_fire_controller) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.633800] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:60:19:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K the expression has a constant value but is not a C++ constant-expression\n'}
+[2.633848] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:60:44:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Knarrowing conversion of \xe2\x80\x98\x1b[01m\x1b[K((- LIGHTBAR_LENGTH) / ((double)2.0e+0f))\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing\x07-Wnarrowing\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.633880] (gimbal_fire_controller) StderrLine: {'line': b'   60 |     { ARMOR_WIDTH / 2.0f, \x1b[01;35m\x1b[K-LIGHTBAR_LENGTH / 2.0f\x1b[m\x1b[K, 0.0f},\n'}
+[2.633914] (gimbal_fire_controller) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.633943] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:60:44:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K the expression has a constant value but is not a C++ constant-expression\n'}
+[2.633975] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:61:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Knarrowing conversion of \xe2\x80\x98\x1b[01m\x1b[K(((double)ARMOR_WIDTH) / ((double)2.0e+0f))\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing\x07-Wnarrowing\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.634022] (gimbal_fire_controller) StderrLine: {'line': b'   61 |     { \x1b[01;35m\x1b[KARMOR_WIDTH / 2.0f\x1b[m\x1b[K,  LIGHTBAR_LENGTH / 2.0f, 0.0f},\n'}
+[2.634051] (gimbal_fire_controller) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.634080] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:61:19:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K the expression has a constant value but is not a C++ constant-expression\n'}
+[2.634108] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:61:44:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Knarrowing conversion of \xe2\x80\x98\x1b[01m\x1b[K(((double)LIGHTBAR_LENGTH) / ((double)2.0e+0f))\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing\x07-Wnarrowing\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.634138] (gimbal_fire_controller) StderrLine: {'line': b'   61 |     { ARMOR_WIDTH / 2.0f,  \x1b[01;35m\x1b[KLIGHTBAR_LENGTH / 2.0f\x1b[m\x1b[K, 0.0f},\n'}
+[2.634167] (gimbal_fire_controller) StderrLine: {'line': b'      |                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.634195] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:61:44:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K the expression has a constant value but is not a C++ constant-expression\n'}
+[2.634224] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:62:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Knarrowing conversion of \xe2\x80\x98\x1b[01m\x1b[K((- ARMOR_WIDTH) / ((double)2.0e+0f))\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing\x07-Wnarrowing\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.634256] (gimbal_fire_controller) StderrLine: {'line': b'   62 |     {\x1b[01;35m\x1b[K-ARMOR_WIDTH / 2.0f\x1b[m\x1b[K,  LIGHTBAR_LENGTH / 2.0f, 0.0f}};\n'}
+[2.634283] (gimbal_fire_controller) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.634311] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:62:19:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K the expression has a constant value but is not a C++ constant-expression\n'}
+[2.634340] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:62:44:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Knarrowing conversion of \xe2\x80\x98\x1b[01m\x1b[K(((double)LIGHTBAR_LENGTH) / ((double)2.0e+0f))\x1b[m\x1b[K\xe2\x80\x99 from \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing\x07-Wnarrowing\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.634371] (gimbal_fire_controller) StderrLine: {'line': b'   62 |     {-ARMOR_WIDTH / 2.0f,  \x1b[01;35m\x1b[KLIGHTBAR_LENGTH / 2.0f\x1b[m\x1b[K, 0.0f}};\n'}
+[2.634399] (gimbal_fire_controller) StderrLine: {'line': b'      |                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.634435] (gimbal_fire_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/home/spy/chapt_3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:62:44:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K the expression has a constant value but is not a C++ constant-expression\n'}
+[2.703790] (-) TimerEvent: {}
+[2.803943] (-) TimerEvent: {}
+[2.904095] (-) TimerEvent: {}
+[3.004239] (-) TimerEvent: {}
+[3.104381] (-) TimerEvent: {}
+[3.204659] (-) TimerEvent: {}
+[3.304908] (-) TimerEvent: {}
+[3.405150] (-) TimerEvent: {}
+[3.505400] (-) TimerEvent: {}
+[3.605661] (-) TimerEvent: {}
+[3.705927] (-) TimerEvent: {}
+[3.806211] (-) TimerEvent: {}
+[3.906491] (-) TimerEvent: {}
+[4.006783] (-) TimerEvent: {}
+[4.107066] (-) TimerEvent: {}
+[4.207337] (-) TimerEvent: {}
+[4.307604] (-) TimerEvent: {}
+[4.407852] (-) TimerEvent: {}
+[4.508106] (-) TimerEvent: {}
+[4.608353] (-) TimerEvent: {}
+[4.708617] (-) TimerEvent: {}
+[4.808866] (-) TimerEvent: {}
+[4.909122] (-) TimerEvent: {}
+[5.009396] (-) TimerEvent: {}
+[5.109673] (-) TimerEvent: {}
+[5.209942] (-) TimerEvent: {}
+[5.310238] (-) TimerEvent: {}
+[5.410531] (-) TimerEvent: {}
+[5.510775] (-) TimerEvent: {}
+[5.611032] (-) TimerEvent: {}
+[5.711313] (-) TimerEvent: {}
+[5.811582] (-) TimerEvent: {}
+[5.911855] (-) TimerEvent: {}
+[6.012132] (-) TimerEvent: {}
+[6.112407] (-) TimerEvent: {}
+[6.212655] (-) TimerEvent: {}
+[6.312900] (-) TimerEvent: {}
+[6.413136] (-) TimerEvent: {}
+[6.513377] (-) TimerEvent: {}
+[6.613633] (-) TimerEvent: {}
+[6.713881] (-) TimerEvent: {}
+[6.814132] (-) TimerEvent: {}
+[6.914402] (-) TimerEvent: {}
+[7.013470] (gimbal_fire_controller) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable auto_aim_node\x1b[0m\n'}
+[7.014439] (-) TimerEvent: {}
+[7.114621] (-) TimerEvent: {}
+[7.214911] (-) TimerEvent: {}
+[7.315171] (-) TimerEvent: {}
+[7.415468] (-) TimerEvent: {}
+[7.515755] (-) TimerEvent: {}
+[7.616025] (-) TimerEvent: {}
+[7.694053] (gimbal_fire_controller) StdoutLine: {'line': b'[100%] Built target auto_aim_node\n'}
+[7.697267] (gimbal_fire_controller) CommandEnded: {'returncode': 0}
+[7.697785] (gimbal_fire_controller) JobProgress: {'identifier': 'gimbal_fire_controller', 'progress': 'install'}
+[7.700347] (gimbal_fire_controller) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/spy/chapt_3/build/gimbal_fire_controller'], 'cwd': '/home/spy/chapt_3/build/gimbal_fire_controller', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'spy'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/spy/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/211/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/spy'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.105.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/211/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/spy/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/211/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/211/usr/share/code/code'), ('MANAGERPID', '1401'), ('SYSTEMD_EXEC_PID', '1706'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2500'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'spy'), ('JOURNAL_STREAM', '8:16150'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'spy'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/spy/.local/bin:/opt/ros/humble/bin:/home/spy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/spy-Legion-R9000P-ADR10:@/tmp/.ICE-unix/1683,unix/spy-Legion-R9000P-ADR10:/tmp/.ICE-unix/1683'), ('GTK_EXE_PREFIX', '/snap/code/211/usr'), ('INVOCATION_ID', 'df92409461ac4e6e974d93dffc839cc7'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/211/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/spy/snap/code/211/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-87e153bc1f.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/spy/snap/code/211/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/spy/chapt_3/build/gimbal_fire_controller'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/home/spy/snap/code/211/.local/share:/home/spy/snap/code/211:/snap/code/211/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.701283] (gimbal_fire_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.701456] (gimbal_fire_controller) StdoutLine: {'line': b'-- Installing: /home/spy/chapt_3/install/gimbal_fire_controller/lib/gimbal_fire_controller/auto_aim_node\n'}
+[7.707966] (gimbal_fire_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/spy/chapt_3/install/gimbal_fire_controller/lib/gimbal_fire_controller/auto_aim_node" to ""\n'}
+[7.708059] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/models\n'}
+[7.708109] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/models/tiny_resnet.onnx\n'}
+[7.708153] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/package_run_dependencies/gimbal_fire_controller\n'}
+[7.708195] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/parent_prefix_path/gimbal_fire_controller\n'}
+[7.708236] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/ament_prefix_path.sh\n'}
+[7.708305] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/ament_prefix_path.dsv\n'}
+[7.708337] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/path.sh\n'}
+[7.708389] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/path.dsv\n'}
+[7.708452] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.bash\n'}
+[7.708486] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.sh\n'}
+[7.708521] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.zsh\n'}
+[7.708548] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.dsv\n'}
+[7.708578] (gimbal_fire_controller) StdoutLine: {'line': b'-- Installing: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/package.dsv\n'}
+[7.708632] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/packages/gimbal_fire_controller\n'}
+[7.708686] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/cmake/gimbal_fire_controllerConfig.cmake\n'}
+[7.708757] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/cmake/gimbal_fire_controllerConfig-version.cmake\n'}
+[7.708795] (gimbal_fire_controller) StdoutLine: {'line': b'-- Up-to-date: /home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/package.xml\n'}
+[7.709920] (gimbal_fire_controller) CommandEnded: {'returncode': 0}
+[7.716217] (-) TimerEvent: {}
+[7.719946] (gimbal_fire_controller) JobEnded: {'identifier': 'gimbal_fire_controller', 'rc': 0}
+[7.720381] (-) EventReactorShutdown: {}

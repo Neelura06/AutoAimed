@@ -1,0 +1,52 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/kalman/kalman3d.cpp.o[0m
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:3:1:[m[K [01;31m[Kerror: [m[K‘[01m[KKalmanYaw[m[K’ does not name a type; did you mean ‘[01m[KKalman3D[m[K’?
+    3 | [01;31m[KKalmanYaw[m[K::KalmanYaw(double dt) : dt_(dt) {
+      | [01;31m[K^~~~~~~~~[m[K
+      | [32m[KKalman3D[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:21:8:[m[K [01;31m[Kerror: [m[K‘[01m[KKalmanYaw[m[K’ has not been declared
+   21 | double [01;31m[KKalmanYaw[m[K::predict() {
+      |        [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:[m[K In function ‘[01m[Kdouble predict()[m[K’:
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:22:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kx_[m[K’ was not declared in this scope
+   22 |     [01;31m[Kx_[m[K = F_ * x_;                       // 先验状态
+      |     [01;31m[K^~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:22:10:[m[K [01;31m[Kerror: [m[K‘[01m[KF_[m[K’ was not declared in this scope
+   22 |     x_ = [01;31m[KF_[m[K * x_;                       // 先验状态
+      |          [01;31m[K^~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:23:5:[m[K [01;31m[Kerror: [m[K‘[01m[KP_[m[K’ was not declared in this scope
+   23 |     [01;31m[KP_[m[K = F_ * P_ * F_.transpose() + Q_; // 先验协方差
+      |     [01;31m[K^~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:23:37:[m[K [01;31m[Kerror: [m[K‘[01m[KQ_[m[K’ was not declared in this scope
+   23 |     P_ = F_ * P_ * F_.transpose() + [01;31m[KQ_[m[K; // 先验协方差
+      |                                     [01;31m[K^~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:[m[K At global scope:
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:27:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKalmanYaw[m[K’ has not been declared
+   27 | void [01;31m[KKalmanYaw[m[K::update(double z) {
+      |      [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:[m[K In function ‘[01m[Kvoid update(double)[m[K’:
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:28:22:[m[K [01;31m[Kerror: [m[K‘[01m[KH_[m[K’ was not declared in this scope
+   28 |     double y   = z - [01;31m[KH_[m[K * x_;           //  innovation
+      |                      [01;31m[K^~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:28:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kx_[m[K’ was not declared in this scope
+   28 |     double y   = z - H_ * [01;31m[Kx_[m[K;           //  innovation
+      |                           [01;31m[K^~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:29:23:[m[K [01;31m[Kerror: [m[K‘[01m[KP_[m[K’ was not declared in this scope
+   29 |     double S   = H_ * [01;31m[KP_[m[K * H_.transpose() + R_;
+      |                       [01;31m[K^~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:29:45:[m[K [01;31m[Kerror: [m[K‘[01m[KR_[m[K’ was not declared in this scope
+   29 |     double S   = H_ * P_ * H_.transpose() + [01;31m[KR_[m[K;
+      |                                             [01;31m[K^~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:[m[K At global scope:
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:35:8:[m[K [01;31m[Kerror: [m[K‘[01m[KKalmanYaw[m[K’ has not been declared
+   35 | double [01;31m[KKalmanYaw[m[K::future_pos(double t) const {
+      |        [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:35:40:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kdouble future_pos(double)[m[K’ cannot have cv-qualifier
+   35 | double KalmanYaw::future_pos(double t) [01;31m[Kconst[m[K {
+      |                                        [01;31m[K^~~~~[m[K
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:[m[K In function ‘[01m[Kdouble future_pos(double)[m[K’:
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/kalman/kalman3d.cpp:36:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kx_[m[K’ was not declared in this scope
+   36 |     return [01;31m[Kx_[m[K(0) + t * x_(1); // 当前角 + 角速度 × 时间
+      |            [01;31m[K^~[m[K
+gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:104：CMakeFiles/auto_aim_node.dir/kalman/kalman3d.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/auto_aim_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

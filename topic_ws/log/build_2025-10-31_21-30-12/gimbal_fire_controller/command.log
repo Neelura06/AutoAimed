@@ -1,0 +1,4 @@
+Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/spy/chapt3/topic_ws/build/gimbal_fire_controller
+Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/spy/chapt3/topic_ws/build/gimbal_fire_controller

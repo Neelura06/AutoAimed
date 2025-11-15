@@ -1,0 +1,17 @@
+/home/spy/chapt_3/install/gimbal_fire_controller/lib/gimbal_fire_controller/auto_aim_node
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/models/tiny_resnet.onnx
+/home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/package_run_dependencies/gimbal_fire_controller
+/home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/parent_prefix_path/gimbal_fire_controller
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/ament_prefix_path.sh
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/ament_prefix_path.dsv
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/path.sh
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/path.dsv
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.bash
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.sh
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.zsh
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.dsv
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/package.dsv
+/home/spy/chapt_3/install/gimbal_fire_controller/share/ament_index/resource_index/packages/gimbal_fire_controller
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/cmake/gimbal_fire_controllerConfig.cmake
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/cmake/gimbal_fire_controllerConfig-version.cmake
+/home/spy/chapt_3/install/gimbal_fire_controller/share/gimbal_fire_controller/package.xml

@@ -1,0 +1,25 @@
+[0.007s] Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+[0.022s] [ 25%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o[0m
+[0.023s] [ 50%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/detector.cpp.o[0m
+[0.023s] [ 75%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/src/kalman3d.cpp.o[0m
+[0.028s] In file included from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/kalman3d.cpp:1[m[K:
+[0.028s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/include/gimbal_fire_controller/kalman3d.hpp:2:10:[m[K [01;31m[Kfatal error: [m[KEigen/Dense: 没有那个文件或目录
+[0.028s]     2 | #include [01;31m[K<Eigen/Dense>[m[K
+[0.028s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[0.028s] compilation terminated.
+[0.028s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/detector.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Kdetector.hpp: 没有那个文件或目录
+[0.028s]     1 | #include [01;31m[K"detector.hpp"[m[K
+[0.028s]       |          [01;31m[K^~~~~~~~~~~~~~[m[K
+[0.028s] compilation terminated.
+[0.030s] gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:90：CMakeFiles/auto_aim_node.dir/src/detector.cpp.o] 错误 1
+[0.030s] gmake[2]: *** 正在等待未完成的任务....
+[0.030s] gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:104：CMakeFiles/auto_aim_node.dir/src/kalman3d.cpp.o] 错误 1
+[0.212s] In file included from [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:8[m[K:
+[0.212s] [01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/include/gimbal_fire_controller/kalman3d.hpp:2:10:[m[K [01;31m[Kfatal error: [m[KEigen/Dense: 没有那个文件或目录
+[0.212s]     2 | #include [01;31m[K<Eigen/Dense>[m[K
+[0.212s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[0.212s] compilation terminated.
+[0.216s] gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:76：CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o] 错误 1
+[0.217s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/auto_aim_node.dir/all] 错误 2
+[0.217s] gmake: *** [Makefile:146：all] 错误 2
+[0.218s] Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32

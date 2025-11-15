@@ -1,0 +1,14 @@
+[01m[Kcc1plus:[m[K [01;31m[Kfatal error: [m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/detector.cpp: 没有那个文件或目录
+compilation terminated.
+[01m[Kcc1plus:[m[K [01;31m[Kfatal error: [m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/kalman3d.cpp: 没有那个文件或目录
+compilation terminated.
+gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:90：CMakeFiles/auto_aim_node.dir/src/detector.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:104：CMakeFiles/auto_aim_node.dir/src/kalman3d.cpp.o] 错误 1
+[01m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/auto_aim_node.cpp:7:10:[m[K [01;31m[Kfatal error: [m[Ktasks/detector.hpp: 没有那个文件或目录
+    7 | #include [01;31m[K"tasks/detector.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/auto_aim_node.dir/build.make:76：CMakeFiles/auto_aim_node.dir/src/auto_aim_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/auto_aim_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

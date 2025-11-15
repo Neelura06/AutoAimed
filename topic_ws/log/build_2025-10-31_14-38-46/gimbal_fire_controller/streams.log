@@ -1,0 +1,8 @@
+[0.007s] Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+[0.028s] [ 50%] [32mBuilding CXX object CMakeFiles/gimbal_fire_node.dir/src/main.cpp.o[0m
+[0.031s] [01m[Kcc1plus:[m[K [01;31m[Kfatal error: [m[K/home/spy/chapt3/topic_ws/src/gimbal_fire_controller/src/main.cpp: 没有那个文件或目录
+[0.031s] compilation terminated.
+[0.032s] gmake[2]: *** [CMakeFiles/gimbal_fire_node.dir/build.make:76：CMakeFiles/gimbal_fire_node.dir/src/main.cpp.o] 错误 1
+[0.032s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/gimbal_fire_node.dir/all] 错误 2
+[0.032s] gmake: *** [Makefile:146：all] 错误 2
+[0.033s] Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32

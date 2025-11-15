@@ -1,0 +1,8 @@
+source;share/gimbal_fire_controller/hook/cmake_prefix_path.ps1
+source;share/gimbal_fire_controller/hook/cmake_prefix_path.dsv
+source;share/gimbal_fire_controller/hook/cmake_prefix_path.sh
+source;share/gimbal_fire_controller/local_setup.bash
+source;share/gimbal_fire_controller/local_setup.dsv
+source;share/gimbal_fire_controller/local_setup.ps1
+source;share/gimbal_fire_controller/local_setup.sh
+source;share/gimbal_fire_controller/local_setup.zsh

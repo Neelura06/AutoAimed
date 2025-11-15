@@ -1,0 +1,26 @@
+[0.009s] Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+[0.037s] [ 25%] [32mBuilding CXX object CMakeFiles/auto_aim_node.dir/kalman/kalman3d.cpp.o[0m
+[2.060s] [ 50%] [32m[1mLinking CXX executable auto_aim_node[0m
+[2.661s] [100%] Built target auto_aim_node
+[2.665s] Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/spy/chapt3/topic_ws/build/gimbal_fire_controller -- -j32 -l32
+[2.668s] Invoking command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/spy/chapt3/topic_ws/build/gimbal_fire_controller
+[2.669s] -- Install configuration: ""
+[2.669s] -- Installing: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/lib/gimbal_fire_controller/auto_aim_node
+[2.675s] -- Set runtime path of "/home/spy/chapt3/topic_ws/install/gimbal_fire_controller/lib/gimbal_fire_controller/auto_aim_node" to ""
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/models
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/ament_index/resource_index/package_run_dependencies/gimbal_fire_controller
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/ament_index/resource_index/parent_prefix_path/gimbal_fire_controller
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/ament_prefix_path.sh
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/ament_prefix_path.dsv
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/path.sh
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/environment/path.dsv
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.bash
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.sh
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.zsh
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/local_setup.dsv
+[2.675s] -- Installing: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/package.dsv
+[2.675s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/ament_index/resource_index/packages/gimbal_fire_controller
+[2.676s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/cmake/gimbal_fire_controllerConfig.cmake
+[2.676s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/cmake/gimbal_fire_controllerConfig-version.cmake
+[2.676s] -- Up-to-date: /home/spy/chapt3/topic_ws/install/gimbal_fire_controller/share/gimbal_fire_controller/package.xml
+[2.677s] Invoked command in '/home/spy/chapt3/topic_ws/build/gimbal_fire_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/spy/chapt3/topic_ws/build/gimbal_fire_controller
